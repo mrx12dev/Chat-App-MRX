@@ -6,6 +6,7 @@
   <meta http-equiv="X-UA-Compatible" content="ie=edge">
   <title>Realtime Chat Application MRX</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/x-icon" href="icon.ico" />
   <!-- Font Awesome 4.7.0 CDN -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
   <script>
